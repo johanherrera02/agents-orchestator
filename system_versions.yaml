@@ -1,0 +1,24 @@
+# 🧊 Orquestador Multi-Agente — Registro Global de Versiones
+# Archivo fuente de verdad para sincronización con repositorios remotos.
+
+components:
+  agent-teams-lite:
+    installed_version: "v2.0"
+    description: "Framework orquestador base Delegate-Only + MAPF v2"
+    last_sync_date: "2026-03-08"
+    repository: "Gentleman-Programming/agent-teams-lite"
+    local_path: "G:/Mi unidad/AI/agents-orchestator"
+    
+  engram:
+    installed_version: "v1.9.0"
+    description: "Memoria MCP basada en SQLite FTS5"
+    last_sync_date: "2026-03-08"
+    repository: "hannesrudolph/engram"
+    local_path: "{proyecto}/.agent/bin/engram.exe"
+
+  guardian-angel:
+    installed_version: "v1.0"
+    description: "Reglas arquitectónicas estáticas (vía prompt)"
+    last_sync_date: "2026-03-02"
+    repository: "gentleman-guardian-angel"
+    local_path: "{proyecto}/.agent/rules/GUARDIAN_RULES.md"

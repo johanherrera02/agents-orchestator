@@ -1,0 +1,41 @@
+{
+    "version": "1.0.0",
+    "description": "Catálogo de skills core del framework agents-orchestrator",
+    "skills": {
+        "evaluator": {
+            "description": "Valida outputs de Workers con feedback quirúrgico en reintentos",
+            "type": "llm",
+            "path": "evaluator/"
+        },
+        "agent-setup": {
+            "description": "Inicializa un proyecto con la estructura .agent/ y agent.db",
+            "type": "script",
+            "path": "agent-setup/"
+        },
+        "skill-scaffolder": {
+            "description": "Crea la estructura de un nuevo skill y lo indexa en skills_vec",
+            "type": "script",
+            "path": "skill-scaffolder/"
+        },
+        "python-concurrency-expert": {
+            "description": "Especialista en Multiprocessing, Asyncio y ML Inference en entornos como Windows donde PyTorch o Subprocesos pueden colapsar",
+            "type": "llm",
+            "path": "python-concurrency-expert/"
+        },
+        "task-queue-debugger": {
+            "description": "Auditor de Estados y Fallos Silenciosos en sistemas de colas, workers u orquestadores que entran en bucles infinitos",
+            "type": "llm",
+            "path": "task-queue-debugger/"
+        },
+        "mapf-persona-compiler": {
+            "description": "Utilidad para compilar grandes perfiles Markdown de gobernanza (skills de rol) en Tiered Instructions compactas",
+            "type": "llm",
+            "path": "mapf-persona-compiler/"
+        },
+        "angular-architect": {
+            "description": "Senior Angular Architect AI agent especializado en Angular moderno (v17-21), Zoneless, Signals, y mejores prácticas de arquitectura empresarial",
+            "type": "llm",
+            "path": "angular-architect/"
+        }
+    }
+}
